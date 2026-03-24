@@ -1,0 +1,14 @@
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\bin\Debug\net8.0\FlappyBirds.exe
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\bin\Debug\net8.0\FlappyBirds.deps.json
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\bin\Debug\net8.0\FlappyBirds.runtimeconfig.json
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\bin\Debug\net8.0\FlappyBirds.dll
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\bin\Debug\net8.0\FlappyBirds.pdb
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\FlappyBirds.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\FlappyBirds.AssemblyInfoInputs.cache
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\FlappyBirds.AssemblyInfo.cs
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\FlappyBirds.csproj.CoreCompileInputs.cache
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\FlappyBirds.dll
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\refint\FlappyBirds.dll
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\FlappyBirds.pdb
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\FlappyBirds.genruntimeconfig.cache
+C:\Users\p.cascudo\Documents\FlappyBirds\FlappyBirds\obj\Debug\net8.0\ref\FlappyBirds.dll
